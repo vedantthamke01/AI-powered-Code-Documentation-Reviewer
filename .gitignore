@@ -1,0 +1,19 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python virtual environments and bytecode
+myenv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Streamlit and test tooling
+.streamlit/secrets.toml
+.pytest_cache/
+.coverage
+
+# Local ChromaDB data
+chroma_db/
